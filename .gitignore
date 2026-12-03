@@ -1,0 +1,6 @@
+# Личные настройки и рабочие файлы виджета — не публикуются
+settings.json
+clock.pid
+clock-error.log
+*.log
+*.tmp
