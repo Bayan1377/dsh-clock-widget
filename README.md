@@ -5,6 +5,8 @@
 
 **Репозиторий:** <https://github.com/Bayan1377/dsh-clock-widget>
 
+![Виджет-часы на рабочем столе](preview.png)
+
 ## Быстрая установка с GitHub
 
 ```powershell
